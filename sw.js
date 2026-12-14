@@ -1,5 +1,5 @@
 ﻿/* Умный навигатор — офлайн-кэш приложения */
-const CACHE = "nav-app-v5";
+const CACHE = "nav-app-v6";
 const ASSETS = [
   "./",
   "./index.html",
@@ -50,5 +50,6 @@ self.addEventListener("fetch", (event) => {
     })
   );
 });
+
 
 
