@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поиск мест рядом — Умный навигатор</title>
+<meta name="description" content="Умный навигатор: ближайшие места на карте Яндекса, голосовые подсказки, автобусы и электрички.">
+<meta name="theme-color" content="#1E6FF2">
+<meta name="keywords" content="ближайшие места, карта навигатор, найти кафе рядом, аптека рядом, азс рядом, остановка рядом, поиск мест на карте">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Умный навигатор">
+<meta name="geo.region" content="RU-MOW">
+<meta name="geo.placename" content="Москва">
+<meta name="geo.position" content="55.7539;37.6208">
+<meta name="ICBM" content="55.7539, 37.6208">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Умный навигатор">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Поиск ближайших мест на карте — Умный навигатор">
+<meta property="og:description" content="Ближайшие места на карте Яндекса: кафе, аптеки, АЗС, парковки, банкоматы, остановки. Сортировка по расстоянию, цене и рейтингу.">
+<meta property="og:image" content="icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Поиск ближайших мест на карте — Умный навигатор">
+<meta name="twitter:description" content="Ближайшие места на карте Яндекса: кафе, аптеки, АЗС, парковки, банкоматы, остановки. Сортировка по расстоянию, цене и рейтингу.">
+<meta name="twitter:image" content="icon-512.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "Умный навигатор", "alternateName": ["Навигатор ближайших мест", "Карта навигатор ближайшее место"], "inLanguage": "ru", "description": "Карта Яндекса, ближайшие места рядом, маршрут по дорогам и голосовые подсказки.", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "search.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}}, {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Ближайшие места на карте", "inLanguage": "ru"}]</script>
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E6FF2'/%3E%3Cpath d='M32 12 46 50 32 42 18 50Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap app-bar">
+    <a class="logo" href="index.html" aria-label="Умный навигатор — на главную">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M12 2.5 20 21l-8-4.6L4 21 12 2.5Z" fill="#fff"/></svg>
+      </span>
+      Умный навигатор
+    </a>
+    <nav class="app-tabs" aria-label="Разделы"><a href="index.html"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v9h12v-9"/></svg>обзор</a><a href="search.html" aria-selected="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>поиск</a><a href="navigator.html"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>навигатор</a><a href="transport.html"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="3"/><path d="M4 10h16M8 21l1-3M16 21l-1-3"/></svg>транспорт</a><a href="app.html"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg>приложение</a></nav>
+    <button class="btn ghost small install-btn" type="button" id="btnInstallTop" aria-haspopup="dialog" aria-controls="installDialog" aria-label="Установить приложение">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
+      <span>Установить</span>
+    </button>
+  </div>
+</header>
+<main class="app-main">
+<section class="view active" data-view="search" id="search" aria-label="Поиск мест">
+    <div class="view-inner wrap">
+      <div class="view-top">
+        <div>
+          <div class="eyebrow">Поиск мест</div>
+          <h1>ближайшие места</h1>
+        </div>
+        <p class="view-sub">Список начинается с ближайшей точки. Переключите сортировку, если важнее цена или отзывы.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="field search-field">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Название, адрес, категория" aria-label="Поиск по названию, адресу или категории" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list">
+          <div class="suggest" id="suggest" role="listbox" aria-label="Подсказки поиска" hidden></div>
+        </div>
+        <label class="field">
+          <span>Сортировка</span>
+          <select id="sort" aria-label="Сортировка результатов">
+            <option value="near">Ближайшие</option>
+            <option value="price">Дешевле</option>
+            <option value="rating">Отзывы</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Радиус</span>
+          <select id="radius" aria-label="Радиус поиска">
+            <option value="1000">1 км</option>
+            <option value="3000">3 км</option>
+            <option value="6000" selected>6 км</option>
+            <option value="15000">15 км</option>
+            <option value="0">Всё</option>
+          </select>
+        </label>
+        <div class="srcseg" role="tablist" aria-label="Источник данных">
+          <button role="tab" aria-selected="false" data-src="live" type="button">Реальные</button>
+          <button role="tab" aria-selected="true" data-src="demo" type="button">Демо</button>
+        </div>
+        <button class="btn ghost small" id="btnGeo" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="geo-label">Моё местоположение</span></button>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="Категория мест"></div>
+
+      <div class="layout">
+        <div class="list-panel">
+          <div class="status demo" id="listStatus" aria-live="polite">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Показан центр Москвы. Нажмите «Моё местоположение», чтобы отсортировать от вас.</span>
+          </div>
+          <div id="poiList"></div>
+        </div>
+
+        <div class="map-panel" id="mapPanel">
+          <div class="map-top">
+            <div class="map-title"><span class="map-dot"></span>Карта <span class="map-hint" id="mapHint"></span></div>
+            <div class="map-links"><a class="map-link" href="navigator.html">Навигатор →</a><a id="yandexOpen" href="https://yandex.ru/maps/" target="_blank" rel="noopener">Яндекс.Карты ↗</a></div>
+          </div>
+          <div class="stage" id="stage">
+            <div class="tiles" id="tiles" aria-hidden="true"></div>
+            <svg class="scheme" id="scheme" role="img" aria-label="Карта ближайших мест и маршрут"></svg>
+            <div class="map-controls">
+              <button type="button" id="zoomIn" aria-label="Приблизить карту" title="Приблизить">+</button>
+              <button type="button" id="zoomOut" aria-label="Отдалить карту" title="Отдалить">−</button>
+              <button type="button" id="recenter" aria-label="Вернуться к моей точке" title="К моей точке">◎</button>
+            </div>
+            <div class="map-scale" id="mapScale"><i id="scaleBar"></i><span id="scaleText">—</span></div>
+            <div class="map-attrib">© Яндекс</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap site-foot-grid">
+    <div class="foot-brand">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M12 2.5 20 21l-8-4.6L4 21 12 2.5Z" fill="#fff"/></svg>
+        </span>
+        умный навигатор
+      </a>
+      <p>поиск мест, навигатор с голосом и транспорт в одном окне. карта — Яндекс, маршруты по дорогам — OSRM.</p>
+    </div>
+    <nav class="site-foot-links" aria-label="Разделы сайта">
+      <a href="index.html">обзор</a>
+      <a href="search.html">поиск</a>
+      <a href="navigator.html">навигатор</a>
+      <a href="transport.html">транспорт</a>
+      <a href="app.html">приложение</a>
+    </nav>
+    <div class="site-foot-meta"><span>© 2026</span><span>сделано для москвы</span></div>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Разделы"><a href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v9h12v-9"/></svg>обзор</a><a href="search.html" aria-selected="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>поиск</a><a href="navigator.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>навигатор</a><a href="transport.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="3"/><path d="M4 10h16M8 21l1-3M16 21l-1-3"/></svg>транспорт</a><a href="app.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg>приложение</a></nav>
+<div class="hud" id="hud" hidden>
+  <div class="hud-speed"><b id="hudSpeed">0</b><span>км/ч</span></div>
+  <div class="hud-main">
+    <div class="hud-ins" id="hudIns">Готов к движению</div>
+    <div class="hud-sub" id="hudSub">—</div>
+  </div>
+  <button class="hud-btn" type="button" id="hudVoice" aria-pressed="true">Голос</button>
+  <button class="hud-btn" type="button" id="hudStop" title="Завершить">Стоп</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog class="dlg" id="installDialog" aria-labelledby="dlgTitle">
+  <div class="dlg-in">
+    <button class="dlg-x" type="button" id="dlgClose" aria-label="Закрыть окно">×</button>
+    <h2 id="dlgTitle">Установить навигатор</h2>
+    <p class="dlg-sub">Сайт ставится как приложение: иконка на главном экране, полный экран, карта и места доступны без сети.</p>
+    <div class="dlg-row"><b>iPhone</b><span>«Поделиться» → «На экран “Домой”»</span></div>
+    <div class="dlg-row"><b>Android</b><span>Меню браузера → «Установить приложение»</span></div>
+    <div class="dlg-row"><b>Компьютер</b><span>Значок установки в адресной строке Chrome, Edge или Яндекс Браузера</span></div>
+    <p class="dlg-note" id="dlgNote">Установка работает только по адресу http(s): запустите файл <b>start-server.cmd</b> и откройте http://localhost:8080 — тогда браузер покажет своё окно установки.</p>
+    <div class="dlg-actions">
+      <button class="btn" type="button" id="dlgInstall" hidden>Установить сейчас</button>
+      <button class="btn ghost" type="button" id="dlgOk">Понятно</button>
+    </div>
+  </div>
+</dialog>
+<script src="assets/app.js"></script>
+</body>
+</html>

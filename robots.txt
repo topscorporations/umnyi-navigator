@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /sw.js
+
+# после публикации замените домен на свой
+Sitemap: https://example.ru/sitemap.xml
