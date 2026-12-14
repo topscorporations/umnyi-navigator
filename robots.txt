@@ -3,4 +3,4 @@ Allow: /
 Disallow: /sw.js
 
 # после публикации замените домен на свой
-Sitemap: https://example.ru/sitemap.xml
+Sitemap: https://topscorporations.github.io/umnyi-navigator/sitemap.xml

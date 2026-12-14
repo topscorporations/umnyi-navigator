@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://example.ru/</loc>
+    <loc>https://topscorporations.github.io/umnyi-navigator/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://example.ru/search.html</loc>
+    <loc>https://topscorporations.github.io/umnyi-navigator/search.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.ru/navigator.html</loc>
+    <loc>https://topscorporations.github.io/umnyi-navigator/navigator.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.ru/transport.html</loc>
+    <loc>https://topscorporations.github.io/umnyi-navigator/transport.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.ru/app.html</loc>
+    <loc>https://topscorporations.github.io/umnyi-navigator/app.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
