@@ -923,3 +923,7 @@
 .faq-item[open] summary::before{content:"–";}
 .faq-item p{margin:10px 0 0;font-size:13.5px}
 @media (max-width:760px){.seo-cols{grid-template-columns:1fr;gap:6px}.seo{padding-bottom:40px}}
+
+.seo-links{margin-top:14px;font-size:13.5px}
+.seo-links a{color:var(--blue);text-decoration:none}
+.seo-links a:hover{text-decoration:underline}

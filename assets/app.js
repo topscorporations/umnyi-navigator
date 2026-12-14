@@ -1567,6 +1567,8 @@
   }
 
   function init(){
+    var preset = document.body.getAttribute("data-preset");
+    if (preset) state.cat = preset;
     renderChips();
     renderList();
     renderMap();
